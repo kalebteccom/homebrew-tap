@@ -1,6 +1,6 @@
 cask "browxai" do
-  version "0.20.1"
-  sha256 "cee66a44a495a80add5af7907a54711b9d5bf059a1e6b6ff94f84462f654b17c"
+  version "0.27.0"
+  sha256 "d55ea662281edc5f9d13d404380f58254a4ae79691569410ef83b8b4169d4739"
 
   url "https://github.com/kalebteccom/browxai/releases/download/v#{version}/browxai-#{version}-macos-arm64.zip",
       verified: "github.com/kalebteccom/browxai/"
