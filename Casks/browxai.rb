@@ -1,8 +1,11 @@
 cask "browxai" do
-  version "0.28.0"
-  sha256 "9a565c5279989284322a89ef5e0e4aad7347329ccd0eeb338e0baff185a446a4"
+  arch arm: "arm64", intel: "x64"
 
-  url "https://github.com/kalebteccom/browxai/releases/download/v#{version}/browxai-#{version}-macos-arm64.zip",
+  version "0.29.0"
+  sha256 arm:   "f68003074271fe29a3943bb71e5be5eced9ac06cc6610fec6124c356eba99d20",
+         intel: "57dec8b09a13ed10de56d551f5ee354f4030140bea15f48058b5ee5064854bc1"
+
+  url "https://github.com/kalebteccom/browxai/releases/download/v#{version}/browxai-#{version}-macos-#{arch}.zip",
       verified: "github.com/kalebteccom/browxai/"
   name "Browxai"
   desc "Browser control for AI agents, hosted by a signed app"
@@ -13,7 +16,6 @@ cask "browxai" do
     strategy :github_latest
   end
 
-  depends_on arch: :arm64
   depends_on macos: :ventura
 
   app "Browxai.app"
