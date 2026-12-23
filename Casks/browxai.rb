@@ -1,9 +1,9 @@
 cask "browxai" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.34.0"
-  sha256 arm:   "32f0f6d39a25ef9ef32e67c0349c1955fda108c7670c85fc9c2e243ac58a6808",
-         intel: "fdc5dada53dffc2721694e78fac20fc2b1f06f38b8fa25da212a66f7fa5c37a6"
+  version "0.35.0"
+  sha256 arm:   "37fd697125f60d3a23eed409516dfefcc128363b5317e6dd58d52dabddc6c236",
+         intel: "9e928f21d3a1d842a948e59ec3fa677bbd578ed4d9acffcef751ce5a1d575fad"
 
   url "https://github.com/kalebteccom/browxai/releases/download/v#{version}/browxai-#{version}-macos-#{arch}.zip",
       verified: "github.com/kalebteccom/browxai/"
